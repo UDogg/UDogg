@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="ACID: Atomicity, Consistency, Isolation, Durability">
+  <defs>
+    <style>
+      .t { font-family: 'Segoe UI','Inter',Helvetica,Arial,sans-serif; }
+      .m { font-family: 'JetBrains Mono',Consolas,'Courier New',monospace; }
+      .card { fill: #1f2335; stroke-width: 2; }
+      .big { font-size: 64px; font-weight: 800; }
+      .name { fill: #c0caf5; font-size: 16px; font-weight: 700; }
+      .desc { fill: #737aa2; font-size: 12px; }
+      .rise { opacity: 0; animation: rise .6s cubic-bezier(.2,.8,.2,1) forwards; }
+      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+      .a1{animation-delay:.1s}.a2{animation-delay:.35s}.a3{animation-delay:.6s}.a4{animation-delay:.85s}
+      .glow { animation: g 4s ease-in-out infinite; }
+      .g2{animation-delay:1s}.g3{animation-delay:2s}.g4{animation-delay:3s}
+      @keyframes g { 0%,100% { stroke-opacity: .35; } 12% { stroke-opacity: 1; } 30% { stroke-opacity: .35; } }
+    </style>
+  </defs>
+  <rect width="900" height="230" rx="14" fill="#1a1b26"/>
+  <text x="450" y="30" text-anchor="middle" class="m" fill="#565f89" font-size="12">-- what "it worked on my machine" must also mean in production</text>
+
+  <g class="rise a1 t">
+    <rect x="24" y="48" width="200" height="160" rx="12" class="card glow" stroke="#7aa2f7"/>
+    <text x="124" y="122" text-anchor="middle" class="big" fill="#7aa2f7">A</text>
+    <text x="124" y="152" text-anchor="middle" class="name">Atomicity</text>
+    <text x="124" y="174" text-anchor="middle" class="desc">all-or-nothing:</text>
+    <text x="124" y="190" text-anchor="middle" class="desc">COMMIT or ROLLBACK</text>
+  </g>
+  <g class="rise a2 t">
+    <rect x="240" y="48" width="200" height="160" rx="12" class="card glow g2" stroke="#bb9af7"/>
+    <text x="340" y="122" text-anchor="middle" class="big" fill="#bb9af7">C</text>
+    <text x="340" y="152" text-anchor="middle" class="name">Consistency</text>
+    <text x="340" y="174" text-anchor="middle" class="desc">constraints &amp; invariants</text>
+    <text x="340" y="190" text-anchor="middle" class="desc">hold before and after</text>
+  </g>
+  <g class="rise a3 t">
+    <rect x="456" y="48" width="200" height="160" rx="12" class="card glow g3" stroke="#9ece6a"/>
+    <text x="556" y="122" text-anchor="middle" class="big" fill="#9ece6a">I</text>
+    <text x="556" y="152" text-anchor="middle" class="name">Isolation</text>
+    <text x="556" y="174" text-anchor="middle" class="desc">concurrent txns don't</text>
+    <text x="556" y="190" text-anchor="middle" class="desc">see each other's mess</text>
+  </g>
+  <g class="rise a4 t">
+    <rect x="672" y="48" width="204" height="160" rx="12" class="card glow g4" stroke="#e0af68"/>
+    <text x="774" y="122" text-anchor="middle" class="big" fill="#e0af68">D</text>
+    <text x="774" y="152" text-anchor="middle" class="name">Durability</text>
+    <text x="774" y="174" text-anchor="middle" class="desc">once committed,</text>
+    <text x="774" y="190" text-anchor="middle" class="desc">it survives a crash</text>
+  </g>
+</svg>

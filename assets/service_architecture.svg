@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-label="Illustrative backend architecture: clients, API gateway, microservices, relational database, message broker, observability">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1b26"/><stop offset="1" stop-color="#13141c"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#24283b" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .t { font-family: 'Segoe UI','Inter',Helvetica,Arial,sans-serif; }
+      .m { font-family: 'JetBrains Mono',Consolas,'Courier New',monospace; }
+      .box { fill: #1f2335; stroke-width: 1.6; }
+      .lbl { fill: #c0caf5; font-size: 14px; font-weight: 600; }
+      .sub { fill: #737aa2; font-size: 11px; }
+      .wire { fill: none; stroke: #3b4261; stroke-width: 1.8; stroke-dasharray: 5 5; animation: flow 1.2s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -20; } }
+      .hb { animation: hb 2.4s ease-in-out infinite; }
+      @keyframes hb { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <rect width="900" height="440" rx="14" fill="url(#bg)"/>
+  <rect width="900" height="440" rx="14" fill="url(#grid)" opacity=".6"/>
+  <text x="450" y="34" text-anchor="middle" class="t" fill="#c0caf5" font-size="18" font-weight="700">The layer I live in: service ↔ API ↔ data</text>
+  <text x="450" y="54" text-anchor="middle" class="m sub">illustrative · request → validate → transact → publish → observe</text>
+
+  <!-- wires -->
+  <path id="w1" class="wire" d="M150 220 H230"/>
+  <path id="w2" class="wire" d="M360 220 C400 220 400 130 450 130"/>
+  <path id="w3" class="wire" d="M360 220 H450"/>
+  <path id="w4" class="wire" d="M360 220 C400 220 400 310 450 310"/>
+  <path id="w5" class="wire" d="M600 130 C650 130 650 175 700 175"/>
+  <path id="w6" class="wire" d="M600 220 C650 220 650 175 700 175"/>
+  <path id="w7" class="wire" d="M600 220 C650 220 650 290 700 290"/>
+  <path id="w8" class="wire" d="M600 310 C650 310 650 290 700 290"/>
+
+  <!-- packets -->
+  <g filter="url(#glow)">
+    <circle r="4.5" fill="#36BCF7"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#w1"/></animateMotion></circle>
+    <circle r="4" fill="#7dcfff"><animateMotion dur="2.2s" begin=".3s" repeatCount="indefinite"><mpath href="#w2"/></animateMotion></circle>
+    <circle r="4" fill="#7dcfff"><animateMotion dur="2s" begin=".6s" repeatCount="indefinite"><mpath href="#w3"/></animateMotion></circle>
+    <circle r="4" fill="#7dcfff"><animateMotion dur="2.4s" begin=".9s" repeatCount="indefinite"><mpath href="#w4"/></animateMotion></circle>
+    <circle r="4" fill="#9ece6a"><animateMotion dur="2s" begin=".4s" repeatCount="indefinite"><mpath href="#w5"/></animateMotion></circle>
+    <circle r="4" fill="#9ece6a"><animateMotion dur="2.3s" begin="1s" repeatCount="indefinite"><mpath href="#w6"/></animateMotion></circle>
+    <circle r="4" fill="#e0af68"><animateMotion dur="2.1s" begin=".7s" repeatCount="indefinite"><mpath href="#w7"/></animateMotion></circle>
+    <circle r="4" fill="#e0af68"><animateMotion dur="2.5s" begin="1.2s" repeatCount="indefinite"><mpath href="#w8"/></animateMotion></circle>
+  </g>
+
+  <!-- clients -->
+  <g class="t">
+    <rect x="30" y="180" width="120" height="80" rx="10" class="box" stroke="#36BCF7"/>
+    <text x="90" y="215" text-anchor="middle" class="lbl">Clients</text>
+    <text x="90" y="235" text-anchor="middle" class="sub">web · partners</text>
+
+    <rect x="230" y="170" width="130" height="100" rx="10" class="box" stroke="#7aa2f7"/>
+    <text x="295" y="210" text-anchor="middle" class="lbl">API Layer</text>
+    <text x="295" y="230" text-anchor="middle" class="sub">REST · auth</text>
+    <text x="295" y="246" text-anchor="middle" class="sub">validation</text>
+
+    <rect x="450" y="100" width="150" height="60" rx="10" class="box" stroke="#bb9af7"/>
+    <text x="525" y="127" text-anchor="middle" class="lbl">Service A</text>
+    <text x="525" y="145" text-anchor="middle" class="sub">domain logic</text>
+    <rect x="450" y="190" width="150" height="60" rx="10" class="box" stroke="#bb9af7"/>
+    <text x="525" y="217" text-anchor="middle" class="lbl">Service B</text>
+    <text x="525" y="235" text-anchor="middle" class="sub">workflow state</text>
+    <rect x="450" y="280" width="150" height="60" rx="10" class="box" stroke="#bb9af7"/>
+    <text x="525" y="307" text-anchor="middle" class="lbl">Service C</text>
+    <text x="525" y="325" text-anchor="middle" class="sub">async consumers</text>
+
+    <rect x="700" y="140" width="170" height="70" rx="10" class="box" stroke="#9ece6a"/>
+    <text x="785" y="170" text-anchor="middle" class="lbl">Relational DB</text>
+    <text x="785" y="190" text-anchor="middle" class="sub">ACID · BEGIN … COMMIT</text>
+    <rect x="700" y="255" width="170" height="70" rx="10" class="box" stroke="#e0af68"/>
+    <text x="785" y="285" text-anchor="middle" class="lbl">Message Broker</text>
+    <text x="785" y="305" text-anchor="middle" class="sub">events · retries · DLQ</text>
+  </g>
+
+  <!-- observability band -->
+  <g class="t">
+    <rect x="30" y="370" width="840" height="44" rx="10" fill="#1f2335" stroke="#f7768e" stroke-width="1.4" stroke-dasharray="6 4"/>
+    <circle cx="56" cy="392" r="6" fill="#f7768e" class="hb"/>
+    <text x="74" y="397" class="lbl" font-size="13">Observability</text>
+    <text x="190" y="397" class="m sub" font-size="12">logs · metrics · traces · correlation-ids · p95/p99 latency · error budgets</text>
+  </g>
+</svg>

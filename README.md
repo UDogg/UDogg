@@ -4,7 +4,7 @@
 
 <h2 align="center">
   <img src="https://media.giphy.com/media/w1OBpBd7kJqHrJnJ13/giphy.gif" width="50">
-  <p align="center"><a href="https://threejs-black.vercel.app/" target="_blank"><img width="80%" alt="Hello, I'm UC, aspiring Full-Stack developer!" src="https://see.fontimg.com/api/renderfont4/BxYl/eyJyIjoiZnMiLCJoIjo4NiwidyI6MjAwMCwiZnMiOjQzLCJmZ2MiOiIjRkZGRkZGIiwiYmdjIjoiIzM1M0Q0QiJ9/SGksIEkgYW0gVUMsIGFzcGlyaW5nIGRldmVsb3Blci4/dirtyboy.png" /></a></p>
+  <p align="center"><a href="https://threejs-black.vercel.app/" target="_blank"><img width="80%" alt="Hi, I'm UC, full-fledged developer." src="assets/hero_banner.svg" /></a></p>
 </h2>
 
 <h3 align="center"><i>👨‍🎓 Computer Science Graduate from Penn State University • 🌐 <a href="https://threejs-black.vercel.app/" target="_blank">Portfolio Website</a> • 💼 <a href="https://www.linkedin.com/in/utkarsh-choudhary-a46146a4/" target="_blank">LinkedIn</a></i></h3>
@@ -12,12 +12,15 @@
 ---
 
 <!-- NAV TABS -->
+<div align="center">
+
 [![About Me](https://img.shields.io/badge/About_Me-111827?style=for-the-badge&logo=github&logoColor=white)](#about-me)
 [![Tech Stack](https://img.shields.io/badge/Tech_Stack-1d4ed8?style=for-the-badge&logo=stackshare&logoColor=white)](#tech-stack)
 [![Portfolio](https://img.shields.io/badge/Portfolio-059669?style=for-the-badge&logo=vercel&logoColor=white)](#portfolio)
 [![Why I Build](https://img.shields.io/badge/Why_I_Build-7c3aed?style=for-the-badge&logo=notion&logoColor=white)](#why-i-build)
 [![Teamwork Playbook](https://img.shields.io/badge/Teamwork_Playbook-db2777?style=for-the-badge&logo=confluence&logoColor=white)](#teamwork-playbook)
 [![GitHub Stats](https://img.shields.io/badge/GitHub_Stats-ea580c?style=for-the-badge&logo=github&logoColor=white)](#github-stats)
+</div>
 
 ---
 
@@ -208,3 +211,315 @@ Coding, for me, isn't just about syntax and systems. It's how I express myself, 
 </p>
 
 <h3 align="center">Let's build systems that actually scale...</h3>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     APPENDED SECTION · v2 · current role, architecture & deep-dives
+     ═══════════════════════════════════════════════════════════════ -->
+
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="divider"/>
+</p>
+
+<!-- NAV TABS · PART 2 -->
+<p align="center">
+  <a href="#current-role"><img src="https://img.shields.io/badge/Current_Role-0f766e?style=for-the-badge&logo=databricks&logoColor=white" alt="Current Role"/></a>
+  <a href="#backend-architecture"><img src="https://img.shields.io/badge/Architecture-4338ca?style=for-the-badge&logo=diagramsdotnet&logoColor=white" alt="Architecture"/></a>
+  <a href="#data-integrity"><img src="https://img.shields.io/badge/ACID_%26_Integrity-15803d?style=for-the-badge&logo=postgresql&logoColor=white" alt="ACID and Integrity"/></a>
+  <a href="#debugging-playbook"><img src="https://img.shields.io/badge/Debugging_Playbook-b91c1c?style=for-the-badge&logo=sentry&logoColor=white" alt="Debugging Playbook"/></a>
+  <a href="#glossary"><img src="https://img.shields.io/badge/Glossary-a16207?style=for-the-badge&logo=bookstack&logoColor=white" alt="Glossary"/></a>
+  <a href="#roadmap"><img src="https://img.shields.io/badge/Roadmap-9333ea?style=for-the-badge&logo=githubactions&logoColor=white" alt="Roadmap"/></a>
+</p>
+
+---
+
+<a id="current-role"></a>
+## 💼 Currently: SDE I @ Fyntune Solutions
+
+<p align="center">
+  <img src="assets/fyntune_terminal.svg" width="100%" alt="Terminal card: Software Development Engineer I at Fyntune Solutions"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Role-Software_Development_Engineer_I-36BCF7?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Domain-Insurtech-bb9af7?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Layer-Backend_%2F_Service--Layer-9ece6a?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Status-active_(running)-success?style=flat-square"/>
+</p>
+
+> [!NOTE]
+> **TL;DR:** I build and maintain the backend plumbing of digital insurance platforms. Think RESTful APIs, transactional data, microservices, and the quiet work of keeping production healthy.
+
+As a **Software Development Engineer I** at **Fyntune Solutions**, I contribute to the backend engineering of modern digital insurance platforms within the insurtech ecosystem. My work focuses on designing and implementing reliable **service-layer components** that enable secure, scalable communication between **APIs**, **databases**, and **distributed services** operating in production environments.
+
+In this role, I collaborate with cross-functional engineering teams to build backend functionality that supports **high-availability systems** responsible for managing convoluted insurance workflows, transactional data, and service communication across **microservice architectures**. My responsibilities include implementing and maintaining **RESTful APIs**, refining **data-access patterns**, and ensuring that backend services are **ACID compliant** under real operational workloads.
+
+A significant part of my day-to-day work involves diagnosing systemic issues across application services, analyzing **performance bottlenecks**, and improving the efficiency and reliability of backend processes interacting with **relational databases** and **message-driven systems**. Through this process, I actively participate in **debugging production systems**, strengthening **observability**, and helping ensure that services remain **resilient** and **maintainable** as the platform evolves.
+
+Working within the insurtech domain also requires navigating the broader architectural and operational constraints of **financial software systems**. Insurance platforms must handle complex **data lifecycles** while preserving **data integrity**, **reliability**, and **traceability**. My contributions focus on building backend components that align with these requirements while supporting **scalable service architectures** and maintainable codebases.
+
+Through this ongoing experience, I continue to deepen my understanding of **backend architecture**, **distributed service design**, and the engineering principles required to support **mission-critical platforms** operating at scale.
+
+### 🗂️ What I do, in engineer-speak
+
+| 🎯 Responsibility | 🔧 Technical surface | 📐 What "good" looks like |
+|---|---|---|
+| Service-layer components | Controllers → services → repositories, DTOs, input validation | Thin controllers, testable business logic, clear boundaries |
+| RESTful APIs | HTTP semantics, status codes, versioning, pagination, auth | Predictable contracts, idempotent `PUT`/`DELETE`, meaningful errors |
+| Data-access patterns | SQL, indexes, joins, query plans (`EXPLAIN`), connection pooling | No N+1 queries, bounded result sets, indexed hot paths |
+| Transactional integrity | `BEGIN` / `COMMIT` / `ROLLBACK`, isolation levels, constraints | ACID guarantees hold under concurrent, real-world load |
+| Message-driven systems | Producers, consumers, retries, dead-letter queues | At-least-once delivery handled safely, no silent drops |
+| Production debugging | Logs, stack traces, metrics, reproduction, root-cause analysis | Fix the cause, not the symptom, and leave a regression test behind |
+| Observability | Structured logging, correlation IDs, latency percentiles | You can answer "what happened?" without SSH-ing into a box |
+
+---
+
+<a id="backend-architecture"></a>
+## 🏗️ The Layer I Live In
+
+<p align="center">
+  <img src="assets/service_architecture.svg" width="100%" alt="Illustrative backend architecture diagram"/>
+</p>
+
+<sub><i>Illustrative only: a generic picture of the kind of system I work on, not a map of any employer's internal architecture.</i></sub>
+
+<details>
+  <summary><b>🔍 Click to see a request's life, as a sequence diagram</b></summary>
+  <br>
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant C as 🧑 Client
+    participant A as 🛡️ API Layer
+    participant S as ⚙️ Service
+    participant D as 🗄️ Relational DB
+    participant Q as 📨 Message Broker
+
+    C->>A: POST /v1/resource (JSON)
+    A->>A: AuthN/AuthZ + schema validation
+    A->>S: validated DTO
+    S->>D: BEGIN
+    S->>D: INSERT / UPDATE (constraints enforced)
+    alt all writes succeed
+        S->>D: COMMIT ✅
+        S-)Q: publish domain event (async)
+        S-->>A: 201 Created
+    else any write fails
+        S->>D: ROLLBACK ↩️
+        S-->>A: 4xx / 5xx + error body
+    end
+    A-->>C: HTTP response + correlation-id
+```
+
+</details>
+
+---
+
+<a id="data-integrity"></a>
+## 🔒 Data Integrity Is a Feature
+
+<p align="center">
+  <img src="assets/acid.svg" width="100%" alt="ACID properties"/>
+</p>
+
+> [!IMPORTANT]
+> In financial and insurance software, a half-written record isn't a bug report, it's an audit finding. That's why **atomicity**, **constraints**, and **traceability** come first and cleverness comes second.
+
+<details>
+  <summary><b>📊 Isolation levels cheat-sheet (SQL standard)</b></summary>
+  <br>
+
+| Isolation level | Dirty read | Non-repeatable read | Phantom read |
+|---|:---:|:---:|:---:|
+| `READ UNCOMMITTED` | ⚠️ possible | ⚠️ possible | ⚠️ possible |
+| `READ COMMITTED` | ✅ prevented | ⚠️ possible | ⚠️ possible |
+| `REPEATABLE READ` | ✅ prevented | ✅ prevented | ⚠️ possible\* |
+| `SERIALIZABLE` | ✅ prevented | ✅ prevented | ✅ prevented |
+
+<sub>\* Engine-dependent. For example, MySQL InnoDB's `REPEATABLE READ` uses next-key locks that prevent most phantoms.</sub>
+
+```sql
+-- the shape of every write I trust
+START TRANSACTION;
+  UPDATE accounts SET balance = balance - :amt WHERE id = :from AND balance >= :amt;
+  -- 0 rows affected? → ROLLBACK, don't pretend it worked
+  UPDATE accounts SET balance = balance + :amt WHERE id = :to;
+  INSERT INTO audit_log (actor, action, entity_id, at) VALUES (:who, 'TRANSFER', :from, NOW());
+COMMIT;
+```
+
+</details>
+
+<details>
+  <summary><b>🧮 Reliability, in math</b></summary>
+  <br>
+
+Availability, as the fraction of time a service is up:
+
+$$
+A = \frac{\text{MTBF}}{\text{MTBF} + \text{MTTR}}
+$$
+
+So there are two levers: fail less often (↑ MTBF) or **recover faster** (↓ MTTR). Good observability is mostly a way to shrink MTTR.
+
+| SLO | Allowed downtime / year |
+|---|---|
+| 99.9% ("three nines") | ≈ 8h 45m |
+| 99.99% ("four nines") | ≈ 52m 36s |
+| 99.999% ("five nines") | ≈ 5m 15s |
+
+</details>
+
+---
+
+<a id="debugging-playbook"></a>
+## 🐛 Production Debugging Playbook
+
+> [!TIP]
+> The bug is rarely where the stack trace ends. It's usually where your assumptions began.
+
+```diff
+- "It works locally, must be prod being weird."
++ Reproduce with prod-shaped data, then read the logs with the correlation-id.
+
+- Add a retry and move on.
++ Ask why it failed, and whether retrying is idempotent.
+
+- SELECT * FROM big_table;  -- "just to check"
++ EXPLAIN the query, add LIMIT, check which index is (not) being used.
+
+- Fix the symptom, close the ticket.
++ Fix the root cause, add a regression test, write a 3-line postmortem.
+```
+
+**My checklist when something's on fire 🔥**
+
+- [x] Confirm impact: who's affected, since when, and is it growing?
+- [x] Grab a **correlation-id** and trace one failing request end-to-end
+- [x] Check recent deploys, config changes, and schema migrations
+- [x] Look at latency **p95/p99**, error rate, DB connections, and queue depth
+- [x] Form *one* hypothesis, test it, then repeat
+- [x] Ship the fix, verify with metrics rather than vibes
+- [x] Leave the system more observable than I found it
+
+<p align="center">
+  <kbd>Ctrl</kbd> + <kbd>F</kbd> through logs → <kbd>EXPLAIN</kbd> the query → <kbd>git blame</kbd> (kindly) → <kbd>Fix</kbd> → <kbd>Test</kbd> → <kbd>Ship</kbd>
+</p>
+
+---
+
+<a id="glossary"></a>
+## 📖 Backend Glossary (the words I use every day)
+
+<details>
+  <summary><b>Click to open the glossary 📚</b></summary>
+  <br>
+
+<dl>
+  <dt>🧱 Service layer</dt>
+  <dd>The tier that holds business logic, sitting between the API/controllers and the data-access (repository) layer.</dd>
+
+  <dt>🌐 REST</dt>
+  <dd>Representational State Transfer: resource-oriented HTTP APIs using standard verbs (<code>GET</code>, <code>POST</code>, <code>PUT</code>, <code>PATCH</code>, <code>DELETE</code>) and status codes.</dd>
+
+  <dt>♻️ Idempotency</dt>
+  <dd>Making the same request N times has the same effect as making it once. This matters a lot when clients and brokers retry.</dd>
+
+  <dt>🔒 ACID</dt>
+  <dd>Atomicity, Consistency, Isolation, Durability: the guarantees a transactional database gives you.</dd>
+
+  <dt>🧩 Microservices</dt>
+  <dd>Independently deployable services, each owning a bounded piece of the domain and talking over APIs or events.</dd>
+
+  <dt>📨 Message broker / DLQ</dt>
+  <dd>Middleware that decouples producers from consumers. A dead-letter queue holds messages that repeatedly fail processing, so they can be inspected instead of lost.</dd>
+
+  <dt>🐢 N+1 query</dt>
+  <dd>Fetching a list with one query and then running one extra query per row. It's the classic hidden performance bottleneck.</dd>
+
+  <dt>🔭 Observability</dt>
+  <dd>The ability to understand a system's internal state from its outputs: <b>logs</b>, <b>metrics</b>, and <b>traces</b>.</dd>
+
+  <dt>🪪 Correlation ID</dt>
+  <dd>A unique ID attached to a request and propagated across services, so one user action can be traced end-to-end.</dd>
+
+  <dt>📈 p95 / p99 latency</dt>
+  <dd>The response time that 95% / 99% of requests beat. Averages hide pain and percentiles expose it.</dd>
+
+  <dt>🧾 Traceability</dt>
+  <dd>Being able to reconstruct who changed what, when, and why. It's non-negotiable in financial systems.</dd>
+
+  <dt>⚖️ CAP theorem</dt>
+  <dd>When a network partition happens, a distributed system has to choose between consistency and availability.</dd>
+</dl>
+
+</details>
+
+---
+
+<a id="roadmap"></a>
+## 🗺️ Learning Roadmap
+
+```mermaid
+mindmap
+  root((UC · Backend))
+    Data
+      SQL query tuning
+      Indexing strategies
+      Transactions & isolation
+    Distributed Systems
+      Message-driven design
+      Idempotency & retries
+      CAP & consistency models
+    Reliability
+      Observability
+      SLOs & error budgets
+      Incident postmortems
+    Platform
+      Docker
+      Kubernetes
+      Redis caching
+    Languages
+      Go
+      Rust
+      Zig
+```
+
+**Tech Queue → Tech Stack progress**
+
+- [x] Ship production REST APIs
+- [x] Debug live production systems
+- [ ] Go deeper on 🐳 **Docker** → ☸️ **Kubernetes**
+- [ ] Add ⚡ **Redis** caching patterns to the toolbox
+- [ ] Build something real in 🐹 **Go** and 🦀 **Rust**
+- [ ] Write up a backend deep-dive for the blog[^1]
+
+[^1]: Blog does not exist yet. That's what the unchecked box is for. 😄
+
+---
+
+<div align="center">
+
+### 🧾 `git log --oneline` of my career so far
+
+</div>
+
+```console
+* a1b2c3d (HEAD -> main) feat: SDE I @ Fyntune Solutions — backend for insurtech platforms
+* 9f8e7d6 feat: 3D portfolio with Three.js + React Three Fiber
+* 5c4b3a2 docs: ENG 202C — concurrency visualizer + botnet research paper
+* 1a2b3c4 chore: graduate from Penn State University (Computer Science)
+* 0000001 init: discover that code is a way to express myself
+```
+
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt="divider"/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=UDogg&label=Profile%20views&color=36BCF7&style=flat-square" alt="profile views"/>
+  <a href="https://www.linkedin.com/in/utkarsh-choudhary-a46146a4/"><img src="https://img.shields.io/badge/Let's_connect-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="https://threejs-black.vercel.app/"><img src="https://img.shields.io/badge/Visit-Portfolio-059669?style=flat-square&logo=vercel&logoColor=white"/></a>
+</p>
+
+<h3 align="center">…and keep them consistent while they do. 🔒⚡</h3>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-label="Terminal card: Utkarsh Choudhary, Software Development Engineer I at Fyntune Solutions">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1b26"/>
+      <stop offset="1" stop-color="#16161e"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#36BCF7"/>
+      <stop offset="0.5" stop-color="#bb9af7"/>
+      <stop offset="1" stop-color="#36BCF7"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-1 0" to="1 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace; font-size: 15px; }
+      .p { fill: #7aa2f7; } .c { fill: #c0caf5; } .k { fill: #bb9af7; } .s { fill: #9ece6a; }
+      .v { fill: #e0af68; } .d { fill: #565f89; } .ok { fill: #9ece6a; } .cy { fill: #7dcfff; }
+      .ln { opacity: 0; animation: show .35s ease-out forwards; }
+      @keyframes show { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: translateX(0); } }
+      .l1{animation-delay:.3s}.l2{animation-delay:.8s}.l3{animation-delay:1.4s}.l4{animation-delay:1.8s}
+      .l5{animation-delay:2.1s}.l6{animation-delay:2.4s}.l7{animation-delay:2.7s}.l8{animation-delay:3.0s}
+      .l9{animation-delay:3.6s}.l10{animation-delay:4.1s}
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .pulse { animation: pulse 1.6s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+    </style>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="897" height="327" rx="14" fill="url(#bg)" stroke="url(#edge)" stroke-width="3"/>
+  <rect x="1.5" y="1.5" width="897" height="38" rx="14" fill="#24283b"/>
+  <rect x="1.5" y="26" width="897" height="14" fill="#24283b"/>
+  <circle cx="26" cy="21" r="6.5" fill="#f7768e"/>
+  <circle cx="48" cy="21" r="6.5" fill="#e0af68"/>
+  <circle cx="70" cy="21" r="6.5" fill="#9ece6a"/>
+  <text x="450" y="26" text-anchor="middle" class="mono d" font-size="13">utkarsh@fyntune: ~/backend — zsh</text>
+
+  <g class="mono">
+    <text x="28" y="72" class="ln l1"><tspan class="p">❯</tspan> <tspan class="c">whoami</tspan></text>
+    <text x="28" y="96" class="ln l2"><tspan class="s">utkarsh.choudhary</tspan> <tspan class="d"># he/him · Penn State CS grad</tspan></text>
+    <text x="28" y="128" class="ln l3"><tspan class="p">❯</tspan> <tspan class="c">cat role.yaml</tspan></text>
+    <text x="28" y="152" class="ln l4"><tspan class="k">title</tspan><tspan class="c">:</tspan>  <tspan class="v">"Software Development Engineer I"</tspan></text>
+    <text x="28" y="174" class="ln l5"><tspan class="k">org</tspan><tspan class="c">:</tspan>    <tspan class="v">"Fyntune Solutions"</tspan></text>
+    <text x="28" y="196" class="ln l6"><tspan class="k">domain</tspan><tspan class="c">:</tspan> <tspan class="v">"insurtech · digital insurance platforms"</tspan></text>
+    <text x="28" y="218" class="ln l7"><tspan class="k">focus</tspan><tspan class="c">:</tspan>  <tspan class="c">[</tspan><tspan class="cy">service-layer</tspan><tspan class="c">, </tspan><tspan class="cy">REST APIs</tspan><tspan class="c">, </tspan><tspan class="cy">ACID transactions</tspan><tspan class="c">, </tspan><tspan class="cy">microservices</tspan><tspan class="c">]</tspan></text>
+    <text x="28" y="240" class="ln l8"><tspan class="k">also</tspan><tspan class="c">:</tspan>   <tspan class="c">[</tspan><tspan class="cy">prod debugging</tspan><tspan class="c">, </tspan><tspan class="cy">perf bottlenecks</tspan><tspan class="c">, </tspan><tspan class="cy">observability</tspan><tspan class="c">]</tspan></text>
+    <text x="28" y="272" class="ln l9"><tspan class="p">❯</tspan> <tspan class="c">systemctl status backend</tspan></text>
+    <g class="ln l10">
+      <circle cx="34" cy="291" r="5" class="ok pulse"/>
+      <text x="46" y="296"><tspan class="ok">active (running)</tspan> <tspan class="d">— uptime: still learning, never idle</tspan></text>
+      <rect x="492" y="283" width="9" height="17" fill="#c0caf5" class="cursor"/>
+    </g>
+  </g>
+</svg>
